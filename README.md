@@ -1,47 +1,21 @@
-# 👋 Hi, I'm Arif Ali Abbas
+# Hi, I'm DLTR 👋
 
-### 🚀 Welcome to my GitHub Profile!
+I'm learning technology, coding, and AI.
 
-I'm interested in technology, AI, digital content, and learning new things.
+## 🚀 Interests
 
-## 🛠️ What I'm Learning
+- AI & Technology
+- Coding
+- Web Development
+- Digital Projects
 
-- 🤖 Artificial Intelligence
-- 💻 Programming
-- 🌐 Web Development
-- 📱 Digital Technology
-- 🎨 AI Content Creation
+## 🌱 Currently Learning
 
-## 🎯 My Goals
+Learning new skills and building projects step by step.
 
-- Learn new technologies
-- Build useful projects
-- Improve my coding skills
-- Create something helpful for others
+## 💡 My Mindset
 
-## 📌 About Me
+**Learn • Build • Improve**
 
-✨ Always learning  
-🚀 Always improving  
-💡 Exploring new ideas  
+Thanks for visiting! 👋
 
----
-
-### ⭐ Thanks for visiting my profile!
-
-**Keep Learning • Keep Creating • Keep Growing 🚀**
-
-<!--
-**arifaliabbas/arifaliabbas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
